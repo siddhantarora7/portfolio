@@ -8,7 +8,7 @@ I'm a junior at Westmount Charter School in Calgary. I do AI/ML research at Algo
 ### now
 
 - AI/ML research at Algoverse AI Research (paper in progress, details once it's public)
-- Co-founder & COO of [usamo.guide](https://www.usamoguide.com), a free olympiad math platform with 3M+ visits
+- COO of [usamo.guide](https://www.usamoguide.com), a free olympiad math platform with 3M+ visits
 - Co-founder of [Olympiad4Everyone](https://olympiad4everyone.com), a free proctored math olympiad that pays AMC fees for schools that can't
 
 ### things I made

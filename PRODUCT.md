@@ -52,7 +52,7 @@ The resume (Google Doc, Oct 2026) is the source of truth for numbers and dates.
 - Algoverse AI Research, AI/ML Researcher, Jun 2026 to present. Paper in progress. Keep every specific (title, topic, model, data, results, venue) off the site until it is public.
 
 **Work**
-- usamo.guide: Co-founder & COO, Mar 2026 to present. Free olympiad math platform, 50+ modules from AMC 8 to USAMO, 40+ person team. 3M+ site visits, 50K+ registered users in under two months (SEO and outreach). Architected the MDX content pipeline, tiered problem database, progress tracking, and auth (Gatsby, React).
+- usamo.guide: COO, Mar 2026 to present. Free olympiad math platform, 50+ modules from AMC 8 to USAMO, 40+ person team. 3M+ site visits, 50K+ registered users in under two months (SEO and outreach). Architected the MDX content pipeline, tiered problem database, progress tracking, and auth (Gatsby, React).
 - Olympiad4Everyone (olympiad4everyone.com, by USAMO Guide): co-founded, Aug 2026 to present. Title: TODO. International proctored online math olympiad (Thanksgiving Edition 1, Nov 7–21, 2026), 1k+ competitors; proceeds fund AMC fees for schools that can't pay. Team of AIME/USAMO/USAJMO qualifiers writing problems, plus grading and awards.
 - CodeTheCure: Software Developer, Mar 2026 to present. AI/ML features (PyTorch, Hugging Face, external APIs) for a cancer-research startup with 5k+ users, built with high school researchers who have lab experience at Yale, Stanford, and MIT.
 - International CodeTheCure Hackathon: Organizer (co-ran). Free, virtual, cancer-focused high school hackathon, 3 weeks ending early Nov 2026. ~100 registrants from ~20 countries so far. Sponsors include MIT THINK and n8n; $1k+ in prizes. Full sponsor list and URL: TODO.

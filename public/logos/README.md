@@ -9,7 +9,7 @@ Required filenames (referenced by `data/content.ts`):
 | File                 | Used for                       |
 | -------------------- | ------------------------------ |
 | `verve.png`          | Verve Consulting (internship)  |
-| `usamoguide.png`     | usamo.guide (co-founder + project) |
+| `usamoguide.png`     | usamo.guide (COO + project) |
 | `school.png`         | High school                    |
 | `usaco.png`          | USACO                          |
 | `cemc.png`           | CEMC (CCC organization)        |

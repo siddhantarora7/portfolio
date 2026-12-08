@@ -14,7 +14,7 @@ export const profile = {
   facts: ["usamo.guide: 3M+ visits, 50K+ users", "Codeforces Expert", "USACO Gold", "AIME 2027 qualifier"],
   /** Used for metadata and OG images. */
   summary:
-    "High school researcher and builder in Calgary. AI/ML research at Algoverse; co-founder of usamo.guide.",
+    "High school researcher and builder in Calgary. AI/ML research at Algoverse; COO @ usamo.guide.",
 };
 
 export const links = {
@@ -86,7 +86,7 @@ export const work: WorkEntry[] = [
   {
     slug: "usamo-guide",
     name: "usamo.guide",
-    role: "Co-founder & COO",
+    role: "COO",
     period: "Mar 2026 – now",
     logo: "/logos/usamoguide.png",
     note: "Free olympiad math platform: 50+ modules from AMC 8 to USAMO, a 40+ person team, and 3M+ visits and 50K+ users in under two months.",
@@ -94,7 +94,7 @@ export const work: WorkEntry[] = [
     extraLinks: [{ label: "source on GitHub", href: "https://github.com/usamoguide/usamo-guide" }],
     about: [
       "usamo.guide is a free, structured path through olympiad math, from AMC 8 to USAMO: 50+ modules, curated resources, problem sets, and progress tracking.",
-      "I co-founded it and run operations as COO, leading a 40+ person team. It grew to 3M+ visits and 50K+ registered users in under two months, mostly through SEO and outreach.",
+      "I run operations as COO, leading a 40+ person team. It grew to 3M+ visits and 50K+ registered users in under two months, mostly through SEO and outreach.",
       "On the engineering side I built the MDX content pipeline, the tiered problem database, progress tracking, and auth, in Gatsby and React.",
     ],
     shots: [

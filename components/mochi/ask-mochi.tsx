@@ -28,7 +28,7 @@ const INTENTS: Intent[] = [
     match: /\b(now|working|doing|current|lately|busy)\b/i,
     answer: () => (
       <>
-        Right now: AI/ML research at Algoverse (paper in progress), running <L href="/work/usamo-guide">usamo.guide</L> as co-founder and COO, and getting{" "}
+        Right now: AI/ML research at Algoverse (paper in progress), running <L href="/work/usamo-guide">usamo.guide</L> as COO, and getting{" "}
         <L href="/work/olympiad4everyone">Olympiad4Everyone</L>&apos;s first edition ready for Nov 7.
       </>
     ),

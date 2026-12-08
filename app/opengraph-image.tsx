@@ -8,6 +8,6 @@ export const contentType = ogContentType;
 export default function Image() {
   return renderOg({
     title: "AI/ML research, and things for math and CS students",
-    subtitle: "Junior in Calgary. AI/ML research at Algoverse, co-founder of usamo.guide, Codeforces Expert.",
+    subtitle: "Junior in Calgary. AI/ML research at Algoverse, COO of usamo.guide, Codeforces Expert.",
   });
 }

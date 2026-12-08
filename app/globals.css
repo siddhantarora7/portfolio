@@ -11,7 +11,6 @@
   --ground: #f4f6f0;
   --field-a: #c4ddf3;
   --field-b: #c0dcf2;
-  --sky-dot: rgb(29 38 33 / 0.16);
   --ink: #1d2621;
   --ink-2: #56625b;
   --rule: rgb(29 38 33 / 0.09);
@@ -40,7 +39,6 @@
   --ground: #0f1512;
   --field-a: #16293d;
   --field-b: #15293d;
-  --sky-dot: rgb(230 237 231 / 0.13);
   --ink: #e6ede7;
   --ink-2: #a3b0a7;
   --rule: rgb(230 237 231 / 0.09);
@@ -176,35 +174,14 @@ textarea {
 }
 
 /* ---------------------------------------------------------------------------
-   Sky: a still sheet of graph paper. A faint dot grid fixed behind
-   everything, strongest at the top and fading out, under static film grain.
-   Nothing here moves; glass blurs the dots, which is what makes it read
-   as glass.
+   Sky: a still backdrop under static film grain.
    --------------------------------------------------------------------------- */
-@property --dot {
-  syntax: "<color>";
-  inherits: true;
-  initial-value: rgb(29 38 33 / 0.16);
-}
-
 .sky {
   position: fixed;
   inset: 0;
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
-  --dot: var(--sky-dot);
-  transition: --dot 1.6s var(--ease-out-expo);
-}
-
-.sky__dots {
-  position: absolute;
-  inset: 0;
-  background-image: radial-gradient(var(--dot) 1.1px, transparent 1.5px);
-  background-size: 22px 22px;
-  background-position: 11px 11px;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgb(0 0 0 / 0.55) 55%, rgb(0 0 0 / 0.2) 100%);
-  mask-image: linear-gradient(to bottom, #000 0%, rgb(0 0 0 / 0.55) 55%, rgb(0 0 0 / 0.2) 100%);
 }
 
 .sky__grain {
@@ -520,11 +497,6 @@ textarea {
   to {
     opacity: 0;
   }
-}
-
-/* typed "matcha": the graph paper steeps green for a few seconds */
-[data-matcha="on"] .sky {
-  --dot: color-mix(in srgb, var(--matcha) 55%, transparent);
 }
 
 /* ---------------------------------------------------------------------------
